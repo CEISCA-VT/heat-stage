@@ -1,0 +1,7 @@
+connection.json
+measurements/
+.build/
+__pycache__/
+*.py[cod]
+.arduino-cli.yaml
+.venv/
